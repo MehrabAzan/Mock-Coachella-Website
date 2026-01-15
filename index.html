@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- head
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+        <title>Coachella</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAgVBMVEXqAF7qAF3qAFzqAFrqAFjrAGLrCmjvQoLyd6PzhKv1mLj3r8j5w9X4ts3vT4bybp382Ob+8ff/+Pv//////f74r83uO3770ePyYZjtMXX6w9nzeKrpAFb0jbTwSoz95O/vOYTvTIb4vND1nrv2qMP6ytz1kLP97PPtH3L6vNfxZ5kwDnPSAAAAxElEQVR4AayRRQIDUQhDIYz7DL/uLvc/YH/XhV2zfWhC/xIzwCaQRJBmmckoL8qqbtoOxsB+GMdJw2z+C6UbNGqxzH53YrWOaNzQFsbCnWpY7A0Uh84PGtbzhCxtY+PQCVsM6UGnKoXdeIyNJyEbblTPGchbOV3AXmdcKQ6UYwhXciCj1dvKOYiS02G6p/BCLsZHD4ciLaev7VsBG1SWgw6b/XyVWZOT526YpvHwys1o5Pmu2qY2ITESpFnK5AneyZ+RBADAVQssySDiGwAAAABJRU5ErkJggg==">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    </head>
+    
+    <body>
+    
+        <!-- navbar
+
+        Purpose:
+        - Navigation bar that allows users to jump to different sections of the webpage
+        - Also holds buttons for user settings (dark mode, reduce motion)
+
+        When To Modify:
+        - [ ] Project 4 (REQUIRED FEATURE)
+        - [ ] Project 5 (REQUIRED FEATURE) 
+        - [ ] Project 8 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        -->
+        <div class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#links">Links</a></li>
+                <li><button id="theme-button">Toggle Dark Mode</button></li>
+            </ul>
+        </div>
+
+        <!-- headings
+         
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+        
+        <div class="header-container" id="home">
+            <img id="header-img" alt="Picture of Coachella" src="/VSCode Edu/img/coachella_2025_7ed8d149-ce5b-4973-a1d5-f96d6643091a.webp"/>
+            <h1 id="header-left" class="header-item">Coachella</h1>
+            <h2 id="header-right" class="header-item">Valley Music & Arts Festival</h2>
+            <div>
+                <button type="button" class="header-button">Music</button>
+                <button type="button" class="header-button">Experience</button>
+            </div>
+        </div>
+
+
+
+        
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2 id="about">About the Event</h2>
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/4RaIrrSnL2k"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+        <p>
+            Coachella is the biggest music festival in the world.
+            It is a place where musicians around the world to perform.
+            If you want to see a certain musician there, chances are that he or she is probably there.
+        </p>
+
+        <h3>Music around the world!</h3>
+        <h4>What Makes Coachella Special</h4>
+        <ul class="about-list">
+            <li> <b>Global Artists:</b> <i>Every single genre of artist across the world gets a chance to perform here.</i></li>
+            <li> <b>Atmosphere:</b> <i>Desert sunsets, palm trees, and massive stages create a festive energy.</i></li>
+            <li> <b>Culture:</b> <i>Fashion, art, and food come personally from Coachella culture.</i></li>
+        </ul>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2>Event Schedule</h2>
+
+        <div class="events-grid" id="schedule">
+            <article class="event-card">
+                <img alt="Picture of the artists." src="/VSCode Edu/img/Screenshot 2025-09-26 005527.png"/>
+                <h3>Live Music</h3>
+                <p>Over 150 artists from every genre live across multiple stages.</p>
+            </article>
+
+            <article class="event-card">
+                <img alt="Pictures of some statues" src="/VSCode Edu/img/ktakvLLQai3eLq8Zr8DGwpR7X0mjKmlp5M1kPFWB.png"/>
+                <h3>Festival Culture</h3>
+                <p>Great fashion, tents, disco, and late-night DJ shows the Coachella culture.</p>
+            </article>
+
+            <article class="event-card">
+                <img alt="Picture of noodles" src="/VSCode Edu/img/vdap2naYsM1aLPBPM1XlrJiNUIe1qO01oKzFeQVe.png"/>
+                <h3>Food + Activities</h3>
+                <p>Dining, markets, ferris wheel rides, and wellness lounges to relax between sets.</p>
+            </article>
+        </div>
+
+<!-- rsvp
+
+Purpose:
+- Section for users to sign up for the event
+- Contains a form for users to input their information, 
+and a list of other users who have signed up
+
+When To Modify:
+- [ ] Project 6 (REQUIRED FEATURE) 
+- [ ] Project 6 (STRETCH FEATURE) 
+- [ ] Any time after
+--> 
+<div id="rsvp">
+    <h2>RSVP</h2>
+    <div class="rsvp-container">
+        <div class="rsvp-para">
+            <p>
+                Come see the music and festivities that Coachella has to offer.
+                Sign up today to see it all in person.
+                Time is very limited so the sooner to sign up the better.
+            </p>
+        </div>
+        <div class="rsvp-participants">
+            <p>🎟️ DJ has joined the concert.</p>
+            <p>🎟️ Amy has joined the concert.</p>
+            <p>🎟️ Teresa has joined the concert.</p>
+            <p id="rsvp-count">🎵 3 people have signed up</p>
+        </div>
+    </div>
+
+    <!--- Sign RSVP Form --->
+    <div class="form-container">
+        <form id="rsvp-form" title="rsvp-form">
+            <!-- form inputs go here -->
+            <label for="name">Name:</label>
+            <input id="name" type="text">
+            <label for="email">Email:</label>
+            <input id="email" type="text">
+            <label for="phone">Phone Number:</label>
+            <input id="phone" type="text">
+        </form>
+        <!-- Submit button -->
+        <button id="rsvp-button">Submit RSVP</button>
+    </div>
+<!-- success modal
+
+Purpose:
+- Modal that appears when a user successfully signs up for the event
+- Contains a personalized message and image
+
+When To Modify:
+- [ ] Project 9 (REQUIRED FEATURE)
+- [ ] Project 9 (STRETCH FEATURE) 
+- [ ] Any time after
+--> 
+
+<div id="success-modal" class="modal">
+    <div class="modal-container">
+        <div id="modal-item">
+            <button id="modal-text-container">Close</button>
+            <p id="modal-text">PLACEHOLDER</p>
+        </div>
+        <div id="modal-item">
+            <img src="\VSCode Edu\img\maxresdefault.jpg" id="modal-img">
+        </div>
+    </div>
+</div> 
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <h2>Links</h2>
+
+        <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
+        <div class="links" id="links">
+            <a class="block" href="https://www.coachella.com/">
+                <article>
+                    <h3>Coachella</h3>
+                    <p>This is Coachella's official website.</p>
+                </article>
+            </a>
+            <a class="block" href="https://www.instagram.com/coachella/?hl=en">
+                <article>
+                    <h3>Coachella's Instagram</h3>
+                    <p>This is Coachella's official Instagram account.</p>
+                </article>
+            </a>      
+        </div>
+            
+        <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] -->
+         <div class="footer">
+                <a href="https://www.coachella.com/passes" target="_blank">Passes</a>
+                <a href="https://shop.coachella.com/" target="_blank">Shop</a>
+         </div>
+        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+         <script src="index.js"></script>
+    </body>
+</html>
